@@ -956,8 +956,8 @@ export default function Portfolio() {
               <a href="mailto:prasanthchamarthi1@gmail.com" className="contact-link">
                 ✉ prasanthchamarthi1@gmail.com
               </a>
-              <a href="tel:+16823075587" className="contact-link">
-                ☎ (682) 307-5587
+              <a href="tel:+15139542389" className="contact-link">
+                ☎ (513) 954-2389
               </a>
               <a href="https://linkedin.com/in/chsssp7" className="contact-link" target="_blank" rel="noopener noreferrer">
                 ↗ LinkedIn
